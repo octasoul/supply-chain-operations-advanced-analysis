@@ -1,0 +1,4 @@
+facility_tier,skus,avg_bullwhip,avg_otif_pct,avg_mape_pct
+Local Fulfillment,1235,1.332,95.041,17.375
+Regional DC,1074,1.505,94.877,17.028
+Factory,691,1.784,94.842,17.255
